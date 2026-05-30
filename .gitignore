@@ -1,0 +1,4 @@
+# Binaries
+*.exe
+*.test
+.DS_Store
